@@ -7,6 +7,16 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: 'VESPA',
+    blurb: 'Separating every singer of an a cappella ensemble with a pitch-informed mask on top of a frozen multi-pitch estimator. AAAI 2027.',
+    status: 'published',
+    links: [
+      { label: 'Project',     href: 'https://junst.github.io/VESPA/' },
+      { label: 'Code',        href: 'https://github.com/Junst/VESPA' },
+      { label: 'HuggingFace', href: 'https://huggingface.co/solbon1212/vespa' },
+    ],
+  },
+  {
     title: 'Jamendo-MT-QA',
     blurb: 'A benchmark for multi-track comparative music question answering. 36K+ comparative QA pairs over 12K Jamendo track pairs.',
     status: 'published',

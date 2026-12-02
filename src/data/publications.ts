@@ -8,6 +8,17 @@ export interface Publication {
 
 export const publications: Publication[] = [
   {
+    title: 'VESPA: Voice-flexible Ensemble Separation via Pitch-informed Analysis',
+    authors: '<strong>Junyoung Koh</strong>, <strong>Jungwoo Kim</strong>, <strong>Thomas Sesmat</strong>, <strong>Zeynel Tok</strong>, and <strong>Carl S. Kim</strong>',
+    venue: '<a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a>',
+    year: 2027,
+    links: [
+      { label: 'Project',     href: 'https://junst.github.io/VESPA/' },
+      { label: 'Code',        href: 'https://github.com/Junst/VESPA' },
+      { label: 'HuggingFace', href: 'https://huggingface.co/solbon1212/vespa' },
+    ],
+  },
+  {
     title: 'Jamendo-MT-QA: A Benchmark for Multi-Track Comparative Music Question Answering',
     authors: '<strong>Junyoung Koh</strong>, Jaeyun Lee, <strong>Soo Yong Kim</strong>, <strong>Gyu Hyeong Choi</strong>, Jung In Koh, <strong>Jordan Phillips</strong>, Yeonjin Lee, and Min Song',
     venue: '<a href="https://2026.aclweb.org/">ACL 2026 Findings</a>',
