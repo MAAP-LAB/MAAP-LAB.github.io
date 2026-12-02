@@ -7,6 +7,16 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: 'M0TET',
+    blurb: 'One pitch track per singer from a vocal-ensemble recording, without voice-role labels. AAAI 2027.',
+    status: 'published',
+    links: [
+      { label: 'Project',     href: 'https://junst.github.io/M0TET/' },
+      { label: 'Code',        href: 'https://github.com/Junst/M0TET' },
+      { label: 'HuggingFace', href: 'https://huggingface.co/solbon1212/m0tet' },
+    ],
+  },
+  {
     title: 'VESPA',
     blurb: 'Separating every singer of an a cappella ensemble with a pitch-informed mask on top of a frozen multi-pitch estimator. AAAI 2027.',
     status: 'published',
