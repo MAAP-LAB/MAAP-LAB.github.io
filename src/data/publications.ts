@@ -75,7 +75,7 @@ export const publications: Publication[] = [
     title: 'Revisiting Input Time-frequency Representations in Multi-pitch Estimation for Vocal Ensembles',
     authors: '<strong>Junyoung Koh</strong> and Hao-Wen Dong',
     venue: 'Under Review',
-    year: 2026,
+    year: 2027,
     links: [
       { label: 'arXiv', href: 'https://arxiv.org/abs/2610.03656' },
       { label: 'PDF',   href: 'https://arxiv.org/pdf/2610.03656' },
@@ -85,13 +85,13 @@ export const publications: Publication[] = [
     title: 'Token Space Matters under Generator Shift: A Controlled Study of AI-Generated Music Detection',
     authors: '<strong>Joonyong Park</strong>, <strong>Jungwoo Kim</strong>, <strong>Junyoung Koh</strong>, and Yuki Saito',
     venue: 'Under Review',
-    year: 2026,
+    year: 2027,
   },
   {
     title: 'Neural Audio Codec for Robust Audio Deepfake Detection',
     authors: '<strong>Jungwoo Kim</strong>, <strong>Joonyong Park</strong>, <strong>Junyoung Koh</strong>, and Jong-Seok Lee',
     venue: 'Under Review',
-    year: 2026,
+    year: 2027,
     links: [
       { label: 'arXiv', href: 'https://arxiv.org/abs/2609.39651' },
       { label: 'PDF',   href: 'https://arxiv.org/pdf/2609.39651' },
