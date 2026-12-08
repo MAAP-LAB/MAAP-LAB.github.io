@@ -11,6 +11,7 @@ export const projects: Project[] = [
     blurb: 'One pitch track per singer from a vocal-ensemble recording, without voice-role labels. AAAI 2027.',
     status: 'published',
     links: [
+      { label: 'arXiv',       href: 'https://arxiv.org/abs/2612.08680' },
       { label: 'Project',     href: 'https://junst.github.io/M0TET/' },
       { label: 'Code',        href: 'https://github.com/Junst/M0TET' },
       { label: 'HuggingFace', href: 'https://huggingface.co/solbon1212/m0tet' },
