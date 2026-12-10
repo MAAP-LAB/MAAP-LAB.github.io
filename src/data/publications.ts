@@ -25,6 +25,7 @@ export const publications: Publication[] = [
     venue: '<a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a>',
     year: 2027,
     links: [
+      { label: 'arXiv',       href: 'https://arxiv.org/abs/2612.13907' },
       { label: 'Project',     href: 'https://junst.github.io/VESPA/' },
       { label: 'Code',        href: 'https://github.com/Junst/VESPA' },
       { label: 'HuggingFace', href: 'https://huggingface.co/solbon1212/vespa' },

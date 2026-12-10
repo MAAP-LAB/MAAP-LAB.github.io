@@ -22,6 +22,7 @@ export const projects: Project[] = [
     blurb: 'Separating every singer of an a cappella ensemble with a pitch-informed mask on top of a frozen multi-pitch estimator. AAAI 2027.',
     status: 'published',
     links: [
+      { label: 'arXiv',       href: 'https://arxiv.org/abs/2612.13907' },
       { label: 'Project',     href: 'https://junst.github.io/VESPA/' },
       { label: 'Code',        href: 'https://github.com/Junst/VESPA' },
       { label: 'HuggingFace', href: 'https://huggingface.co/solbon1212/vespa' },
