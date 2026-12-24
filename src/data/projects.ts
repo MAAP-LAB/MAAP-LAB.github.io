@@ -19,7 +19,7 @@ export const projects: Project[] = [
   },
   {
     title: 'VESPA',
-    blurb: 'Separating every singer of an a cappella ensemble with a pitch-informed mask on top of a frozen multi-pitch estimator. AAAI 2027 (Poster).',
+    blurb: 'Separating every singer of an a cappella ensemble with a pitch-informed mask on top of a frozen multi-pitch estimator. AAAI 2027.',
     status: 'published',
     links: [
       { label: 'arXiv',       href: 'https://arxiv.org/abs/2612.13907' },
