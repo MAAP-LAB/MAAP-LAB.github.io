@@ -8,7 +8,7 @@ export interface Project {
 export const projects: Project[] = [
   {
     title: 'M0TET',
-    blurb: 'One pitch track per singer from a vocal-ensemble recording, without voice-role labels. AAAI 2027.',
+    blurb: 'One pitch track per singer from a vocal-ensemble recording, without voice-role labels. AAAI 2027 (Oral).',
     status: 'published',
     links: [
       { label: 'arXiv',       href: 'https://arxiv.org/abs/2612.08680' },
@@ -19,7 +19,7 @@ export const projects: Project[] = [
   },
   {
     title: 'VESPA',
-    blurb: 'Separating every singer of an a cappella ensemble with a pitch-informed mask on top of a frozen multi-pitch estimator. AAAI 2027.',
+    blurb: 'Separating every singer of an a cappella ensemble with a pitch-informed mask on top of a frozen multi-pitch estimator. AAAI 2027 (Poster).',
     status: 'published',
     links: [
       { label: 'arXiv',       href: 'https://arxiv.org/abs/2612.13907' },

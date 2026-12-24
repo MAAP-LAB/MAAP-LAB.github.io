@@ -10,7 +10,7 @@ export const publications: Publication[] = [
   {
     title: 'M0TET: Role-agnostic Multi-pitch Estimation for Vocal Ensembles',
     authors: '<strong>Junyoung Koh</strong> and Hao-Wen Dong',
-    venue: '<a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a>',
+    venue: '<a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a> (Oral)',
     year: 2027,
     links: [
       { label: 'arXiv',       href: 'https://arxiv.org/abs/2612.08680' },
@@ -22,7 +22,7 @@ export const publications: Publication[] = [
   {
     title: 'VESPA: Voice-flexible Ensemble Separation via Pitch-informed Analysis',
     authors: '<strong>Junyoung Koh</strong>, <strong>Jungwoo Kim</strong>, <strong>Thomas Sesmat</strong>, <strong>Zeynel Tok</strong>, and <strong>Carl S. Kim</strong>',
-    venue: '<a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a>',
+    venue: '<a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a> (Poster)',
     year: 2027,
     links: [
       { label: 'arXiv',       href: 'https://arxiv.org/abs/2612.13907' },
