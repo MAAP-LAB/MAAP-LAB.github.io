@@ -8,7 +8,7 @@ export interface Project {
 export const projects: Project[] = [
   {
     title: 'M0TET',
-    blurb: 'One pitch track per singer from a vocal-ensemble recording, without voice-role labels. AAAI 2027 (Oral).',
+    blurb: 'One pitch track per singer from a vocal-ensemble recording, without voice-role labels. AAAI 2027 ⭐ Oral Presentation.',
     status: 'published',
     links: [
       { label: 'arXiv',       href: 'https://arxiv.org/abs/2612.08680' },

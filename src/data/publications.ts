@@ -10,7 +10,7 @@ export const publications: Publication[] = [
   {
     title: 'M0TET: Role-agnostic Multi-pitch Estimation for Vocal Ensembles',
     authors: '<strong>Junyoung Koh</strong> and Hao-Wen Dong',
-    venue: '<a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a> (Oral)',
+    venue: '<a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a> ⭐ <strong>Oral Presentation</strong>',
     year: 2027,
     links: [
       { label: 'arXiv',       href: 'https://arxiv.org/abs/2612.08680' },
