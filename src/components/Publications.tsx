@@ -34,6 +34,7 @@ export function Publications() {
               <div className="pub-title">{p.title}</div>
               <div className="pub-authors" dangerouslySetInnerHTML={{ __html: p.authors }} />
               <div className="pub-venue" dangerouslySetInnerHTML={{ __html: p.venue }} />
+              {p.awards && <div className="pub-awards" dangerouslySetInnerHTML={{ __html: p.awards }} />}
               {p.links && p.links.length > 0 && (
                 <div className="pub-links">
                   {p.links.map((l, j) => {

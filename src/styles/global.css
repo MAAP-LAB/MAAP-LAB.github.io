@@ -334,6 +334,7 @@ html[data-theme="dark"] .hero-icon-img {
 .pub-item .pub-authors,
 .pub-item .pub-venue { color: var(--text-soft); font-size: 0.93rem; }
 .pub-item .pub-venue { font-style: italic; }
+.pub-item .pub-awards { margin-top: 4px; font-size: 0.88rem; color: var(--accent); }
 .pub-item .pub-links,
 .project-item .project-links {
   font-size: 0.85rem;
